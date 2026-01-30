@@ -1,0 +1,85 @@
+.experience {
+  padding: 100px 80px;
+  /* width: 100vw; */
+  background-image: url("../../assets/logo-bg.png");
+  background-repeat: no-repeat;
+  object-fit: cover;
+  background-position: center;
+}
+
+.experience-wrapper {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 1fr;
+  gap: 20px;
+  position: relative;
+}
+
+/* LEFT */
+.exp-left {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* RIGHT */
+.exp-right {
+  display: flex;
+  align-items: center;
+}
+
+/* CARD */
+.exp-card {
+  /* position: relative; */
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid black;
+}
+
+.exp-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+/* INFO BOX */
+.exp-info-1,
+.exp-info-2,
+.exp-info-3 {
+  position: absolute;
+  background: #fff;
+  padding: 6px 8px;
+  border-radius: 16px;
+  /* width: 150px; */
+  /* height: 100px; */
+  /* max-width: 260px; */
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+.exp-info-1 {
+  top: 150px;
+  left: 350px;
+}
+.exp-info-2 {
+  bottom: 20px;
+  left: 350px;
+}
+.exp-info-3 {
+  top: 300px;
+  right: 250px;
+}
+
+.exp-info h4 {
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #1f3b3b;
+}
+
+.exp-info p {
+  font-size: 8px;
+  line-height: 1.5;
+  color: #555;
+}

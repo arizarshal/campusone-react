@@ -1,0 +1,61 @@
+.features {
+  padding: 90px 80px;
+  background: #fff;
+}
+
+/* TITLE */
+.features-title {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  color: #1f3b3b;
+}
+
+.features-underline {
+  width: 60px;
+  height: 3px;
+  background: #e26d4a;
+  margin: 12px auto 60px;
+}
+
+/* GRID */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+/* CARD */
+.feature-card {
+  background: #fff;
+  border: 1px solid #e9eef3;
+  border-radius: 12px;
+  padding: 24px;
+
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+
+  min-height: 140px;
+}
+
+/* ICON */
+.feature-icon {
+  font-size: 32px;
+  line-height: 1;
+  margin-top: 4px;
+}
+
+/* TEXT */
+.feature-content h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #1f3b3b;
+}
+
+.feature-content p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
+}

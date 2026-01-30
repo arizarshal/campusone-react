@@ -1,0 +1,70 @@
+.property {
+  padding: 80px;
+  background: #fff;
+}
+
+/* HEADER */
+.property-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.property-header h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1f3b3b;
+}
+
+.property-header p {
+  font-size: 14px;
+  color: #666;
+  margin-top: 4px;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111;
+}
+
+.price span {
+  font-size: 14px;
+  font-weight: 500;
+  color: #666;
+}
+
+/* GALLERY GRID */
+.gallery {
+  display: grid;
+  grid-template-columns: 2fr 1.3fr 1fr;
+  gap: 16px;
+}
+
+/* IMAGES */
+.gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* LEFT BIG */
+.gallery-big {
+  height: 360px;
+}
+
+/* CENTER */
+.gallery-mid {
+  height: 360px;
+}
+
+/* RIGHT STACK */
+.gallery-small {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 16px;
+  height: 360px;
+}
+

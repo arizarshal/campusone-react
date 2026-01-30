@@ -1,0 +1,27 @@
+.topspaces {
+  padding: 50px 20px;
+  background-color: #f9f9f9;
+}
+
+.topspaces-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.topspace-card {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+}
+
+.topspace-card img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+.topspace-card h3 {
+  margin: 15px 0 10px;
+  font-size: 20px;
+}
